@@ -1,0 +1,24 @@
+{
+  "name": "Ethereum",
+  "chain": "ETH",
+  "icon": "ethIcon",
+  "rpc": ["https://eth.public-rpc.com"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "https://ethereum.org",
+  "shortName": "ETH",
+  "chainId": 1,
+  "networkId": 1,
+  "status": "active",
+  "explorers": [
+    {
+      "name": "Etherscan",
+      "url": "https://etherscan.io",
+      "standard": "EIP3091"
+    }
+  ]
+}

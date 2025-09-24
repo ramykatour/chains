@@ -1,0 +1,24 @@
+{
+  "name": "Arbitrum One",
+  "chain": "Arbitrum",
+  "icon": "arbitrumIcon",
+  "rpc": ["https://arb1.arbitrum.io/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Ether",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "infoURL": "https://arbitrum.io",
+  "shortName": "ARB",
+  "chainId": 42161,
+  "networkId": 42161,
+  "status": "active",
+  "explorers": [
+    {
+      "name": "Arbiscan",
+      "url": "https://arbiscan.io",
+      "standard": "EIP3091"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Avalanche",
+  "chain": "Avalanche",
+  "icon": "avalancheIcon",
+  "rpc": ["https://api.avax.network/ext/bc/C/rpc"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Avalanche",
+    "symbol": "AVAX",
+    "decimals": 18
+  },
+  "infoURL": "https://avax.network",
+  "shortName": "AVAX",
+  "chainId": 43114,
+  "networkId": 43114,
+  "status": "active",
+  "explorers": [
+    {
+      "name": "SnowTrace",
+      "url": "https://snowtrace.io",
+      "standard": "EIP3091"
+    }
+  ]
+}
